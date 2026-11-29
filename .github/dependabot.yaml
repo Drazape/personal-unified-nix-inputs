@@ -13,7 +13,7 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-      time: "12:30" # after dryBoil update
+      time: "12:30" # half an hour after dryBoil update
     cooldown:
       default-days: 0
     groups:
