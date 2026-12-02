@@ -163,16 +163,16 @@
         "nvidia-470xx-upstream-patches": "nvidia-470xx-upstream-patches"
       },
       "locked": {
-        "lastModified": 1796190112,
-        "narHash": "sha256-06uaAfgOA/9XQoP84qrntmIkjNzQz3HJ7MhPIPutva4=",
+        "lastModified": 1796186816,
+        "narHash": "sha256-29MQUbMV0KyOh4LCYvX1p8uuxg3+FfqW5CM8oSnbew4=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "123ea12f9ed1a789b07dec542d81d6b652735e58",
+        "rev": "a2b88f924b1b6a10bc31310b0747f4f0948af6f0",
         "type": "github"
       },
       "original": {
         "owner": "drazape",
-        "ref": "alpha",
+        "ref": "nix-cache",
         "repo": "nix-dryboil",
         "type": "github"
       }
@@ -739,11 +739,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1796069499,
-        "narHash": "sha256-iUK3xERMoxy6BqTp5tnNIozmVDqt//5baqhOGWywjHE=",
+        "lastModified": 1796182663,
+        "narHash": "sha256-v+NleRGguYUCnUAGlO3y0oahDhSojC5jKj8lUP+zsKQ=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "b105eb130cbb549fab53ab15a0567906fb85f3c0",
+        "rev": "2bc9402446624b81b774f3e4ad7a96556cae162e",
         "type": "github"
       },
       "original": {
