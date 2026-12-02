@@ -163,11 +163,11 @@
         "nvidia-470xx-upstream-patches": "nvidia-470xx-upstream-patches"
       },
       "locked": {
-        "lastModified": 1796195378,
-        "narHash": "sha256-Vh/cHNykPhpF//8RG/sQWuzjyJdEwddkXNZ/3DT3V58=",
+        "lastModified": 1796222046,
+        "narHash": "sha256-MMtUVmq9waWuW7JvLWkqzaJoQgWmmEopeyxAOy4hHpU=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "d006d8240bc1fa48d7a9be71d84fcf4aa2baaf42",
+        "rev": "85040f4113da2b02f401b10ef862bd46e96b7507",
         "type": "github"
       },
       "original": {
@@ -197,11 +197,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796191633,
-        "narHash": "sha256-ez09vzYS+mnispoy+Q5y9IXtR3LS1fO1Fwnoz6HFQV8=",
+        "lastModified": 1796213870,
+        "narHash": "sha256-8z2WHM9AczpslAIrBTpUbUuN8qLQds6y7TWplCVzPec=",
         "owner": "Drazape",
         "repo": "fish-awabbre",
-        "rev": "5f7a7e7319995f10e540ae434e3160597d8e1b9d",
+        "rev": "ca7a3c20aa47eeb52310fa92ed74eaa7d1c69607",
         "type": "github"
       },
       "original": {
@@ -223,11 +223,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796191633,
-        "narHash": "sha256-ez09vzYS+mnispoy+Q5y9IXtR3LS1fO1Fwnoz6HFQV8=",
+        "lastModified": 1796213870,
+        "narHash": "sha256-8z2WHM9AczpslAIrBTpUbUuN8qLQds6y7TWplCVzPec=",
         "owner": "drazape",
         "repo": "fish-awabbre",
-        "rev": "5f7a7e7319995f10e540ae434e3160597d8e1b9d",
+        "rev": "ca7a3c20aa47eeb52310fa92ed74eaa7d1c69607",
         "type": "github"
       },
       "original": {
