@@ -52,8 +52,8 @@
     "chromaleon": {
       "flake": false,
       "locked": {
-        "lastModified": 1791399489,
-        "narHash": "sha256-/1gIJ+yxbWM4Tv8GAWs7ovtY7x/miex7qNzpBZUZ+nU=",
+        "lastModified": 1795399526,
+        "narHash": "sha256-fzpAsUKJd1SrEwQHWtARW5GfVeLeKPcrbjxFJKihrHw=",
         "type": "tarball",
         "url": "https://github.com/Fabito02/ChromaLeon/releases/latest/download/user-accent-colors@fabito02.shell-extension.zip"
       },
@@ -163,11 +163,11 @@
         "nvidia-470xx-upstream-patches": "nvidia-470xx-upstream-patches"
       },
       "locked": {
-        "lastModified": 1796134830,
-        "narHash": "sha256-3Cnziury+8nPHg04E1Zrv8/0qIdiwCu8F3IngNyoclo=",
+        "lastModified": 1796190112,
+        "narHash": "sha256-06uaAfgOA/9XQoP84qrntmIkjNzQz3HJ7MhPIPutva4=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "a80f398cb45ec7ba53c8710add4a278d1acbca1d",
+        "rev": "123ea12f9ed1a789b07dec542d81d6b652735e58",
         "type": "github"
       },
       "original": {
