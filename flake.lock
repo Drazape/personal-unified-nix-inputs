@@ -163,11 +163,11 @@
         "nvidia-470xx-upstream-patches": "nvidia-470xx-upstream-patches"
       },
       "locked": {
-        "lastModified": 1796186816,
-        "narHash": "sha256-29MQUbMV0KyOh4LCYvX1p8uuxg3+FfqW5CM8oSnbew4=",
+        "lastModified": 1796193660,
+        "narHash": "sha256-dtUNu7bOeW4CBPcnPuKo+MvD687bjPSGzdYN1a/t6jY=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "a2b88f924b1b6a10bc31310b0747f4f0948af6f0",
+        "rev": "4e32373f057a578218594905d80931f9d62b87a3",
         "type": "github"
       },
       "original": {
@@ -197,11 +197,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796121505,
-        "narHash": "sha256-98HIQzqgK8HQ4RJWY4KC8fJb5l9xl09kZMjhQTWdm3s=",
+        "lastModified": 1796191468,
+        "narHash": "sha256-1QCVv2dGszs1/bjobexN9EuPg+M/DnQ9yTqm05JFaBA=",
         "owner": "Drazape",
         "repo": "fish-awabbre",
-        "rev": "ffcfefae002304b9f6c6e2f15161e98d95f48143",
+        "rev": "36fca5d2e0131542e237ad307447fef1f8c47c55",
         "type": "github"
       },
       "original": {
@@ -570,11 +570,11 @@
     "mosaic-wm": {
       "flake": false,
       "locked": {
-        "lastModified": 1796070631,
-        "narHash": "sha256-0x5siCOCTTaTlUNolaeliYWEo+jvyOWNzKDUuXcfFYI=",
+        "lastModified": 1796171113,
+        "narHash": "sha256-0yIeDFp6DkzEKHPfYMhMr5bqb54jeqd+iB7vpotqD3E=",
         "owner": "CleoMenezesJr",
         "repo": "MosaicWM",
-        "rev": "1b0b1b614cbde5929d6563dd207bd9781e582740",
+        "rev": "113e6ff8f0627059781a294c45e1d9eda98e3d10",
         "type": "github"
       },
       "original": {
@@ -682,11 +682,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1795911899,
-        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
