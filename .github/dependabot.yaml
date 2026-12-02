@@ -13,7 +13,7 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-      time: "12:30" # half an hour after dryBoil update
+      time: "12:00" # 2 hour after dryBoil update; caching builds can take time
     cooldown:
       default-days: 0
     groups:
