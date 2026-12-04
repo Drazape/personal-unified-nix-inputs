@@ -52,8 +52,8 @@
     "chromaleon": {
       "flake": false,
       "locked": {
-        "lastModified": 1795399526,
-        "narHash": "sha256-fzpAsUKJd1SrEwQHWtARW5GfVeLeKPcrbjxFJKihrHw=",
+        "lastModified": 1796391874,
+        "narHash": "sha256-8jEdaSm8V80XYLuTfJb0+N7O/RJRJbWRMnCYJC/4WbQ=",
         "type": "tarball",
         "url": "https://github.com/Fabito02/ChromaLeon/releases/latest/download/user-accent-colors@fabito02.shell-extension.zip"
       },
@@ -160,14 +160,15 @@
           "nixpkgs"
         ],
         "nvidia-470xx": "nvidia-470xx",
-        "nvidia-470xx-upstream-patches": "nvidia-470xx-upstream-patches"
+        "nvidia-470xx-upstream-patches": "nvidia-470xx-upstream-patches",
+        "paperwm": "paperwm"
       },
       "locked": {
-        "lastModified": 1796293230,
-        "narHash": "sha256-u/rl7KUjwYInb5Rw1wN7UDnhANjoPq5n75x0JjivS8w=",
+        "lastModified": 1796401017,
+        "narHash": "sha256-RdKUJpaJEjfTWzJt3Z6DH8vAALQHraaCW0g+UQgDfYU=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "70cde68d004cae942eecabdddb73c3e7240bce83",
+        "rev": "06e842d6c264ffce046c5e5f3c99394848fa49e2",
         "type": "github"
       },
       "original": {
@@ -486,6 +487,23 @@
         "type": "github"
       },
       "original": {
+        "id": "flake-utils",
+        "type": "indirect"
+      }
+    },
+    "flake-utils_2": {
+      "inputs": {
+        "systems": "systems_2"
+      },
+      "locked": {
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
         "owner": "numtide",
         "repo": "flake-utils",
         "type": "github"
@@ -635,6 +653,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-gnome": {
+      "locked": {
+        "lastModified": 1774023726,
+        "narHash": "sha256-PM7E9SMtCkt85kNsnFnfwf8mIQrXexNSWc4216u+tRE=",
+        "owner": "vitorpavani",
+        "repo": "nixpkgs",
+        "rev": "7c90eaeae3a68e40a45b994a37670b5dc9c122ad",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vitorpavani",
+        "ref": "gnome-50-bump",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-lib": {
       "locked": {
         "lastModified": 1785031560,
@@ -681,6 +715,21 @@
       }
     },
     "nixpkgs_3": {
+      "locked": {
+        "lastModified": 1768571051,
+        "narHash": "sha256-BKah+ebcZu6GNPan/wwXmPoE93ctPMW4BHIiqjlem9U=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "8e13ad6266acf92aa1c61d006f51a30c53d43851",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_4": {
       "locked": {
         "lastModified": 1796087880,
         "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
@@ -732,18 +781,18 @@
       "inputs": {
         "flake-compat": "flake-compat_2",
         "flake-parts": "flake-parts_2",
-        "flake-utils": "flake-utils",
+        "flake-utils": "flake-utils_2",
         "nixpkgs": [
           "nixpkgs"
         ],
-        "systems": "systems_2"
+        "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1796361182,
-        "narHash": "sha256-BbvUZbjjFhwwJGgMfQzHt+z4JAfnyTPDuk+8/7c/VLw=",
+        "lastModified": 1796399175,
+        "narHash": "sha256-oLPxrMaVXPXaIUToR3SgQ0sAsDhU9gZ7gkewQYGLF2c=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "53164da898ad1eca636063c3cdd079e4f241cc27",
+        "rev": "5393a392e70d262d91c1fd4188de49ecb0c125bf",
         "type": "github"
       },
       "original": {
@@ -752,12 +801,33 @@
         "type": "github"
       }
     },
+    "paperwm": {
+      "inputs": {
+        "flake-utils": "flake-utils",
+        "nixpkgs": "nixpkgs_3",
+        "nixpkgs-gnome": "nixpkgs-gnome"
+      },
+      "locked": {
+        "lastModified": 1794719508,
+        "narHash": "sha256-IM6ziqYhrzQCCOTqSnNUsKnU8835Lr4G1b+cOK0nfYc=",
+        "owner": "paperwm",
+        "repo": "PaperWM",
+        "rev": "0cf72e24fe3d781b2afd130b09ecb9aefa92bef1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "paperwm",
+        "ref": "develop",
+        "repo": "PaperWM",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "determinate": "determinate",
         "dryboil": "dryboil",
         "fish-awabbre": "fish-awabbre_2",
-        "nixpkgs": "nixpkgs_3",
+        "nixpkgs": "nixpkgs_4",
         "omniflake": "omniflake"
       }
     },
@@ -777,6 +847,21 @@
       }
     },
     "systems_2": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_3": {
       "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
