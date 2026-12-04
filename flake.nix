@@ -24,6 +24,10 @@
 				flake-parts.follows = "omniflake/flake-parts";
 			};
 		};
+		paperwm = {
+			type="github"; owner="paperwm"; repo="PaperWM";
+			ref = "develop"; # release is broken
+		};
 	};
 
 	outputs = inputs@{...}: inputs;
