@@ -164,11 +164,11 @@
         "paperwm": "paperwm"
       },
       "locked": {
-        "lastModified": 1796491235,
-        "narHash": "sha256-jIG+aAaEhLAiX3m5wZZVYYXySoesPLf8DvjC+riXoxo=",
+        "lastModified": 1796616557,
+        "narHash": "sha256-fCYkTVbscXfDXFyK754yjA0Mq5X53cXOhoUVHHzufBM=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "8ae59b2a7955dfac3dbe671814ffcef8fd036844",
+        "rev": "9f56c7ef2dc0d82e046a3dffab02ab449aaf5b1a",
         "type": "github"
       },
       "original": {
@@ -562,27 +562,27 @@
     "material-bibata-cursor-Dark": {
       "flake": false,
       "locked": {
-        "lastModified": 1790087868,
-        "narHash": "sha256-qRZIG2wGEo6Qvg9+99QSyLKmCfHGsl3DpblF7/+cH4Y=",
+        "lastModified": 1796615891,
+        "narHash": "sha256-YgGswE8SaZai64OG5OiLcN5oNbvKS9eX1gedviG+Efo=",
         "type": "tarball",
-        "url": "https://github.com/SakibShahariar/material-bibata-cursor/releases/download/v1.5.0/bibata-material-dark-v1.5.0.tar.gz"
+        "url": "https://github.com/SakibShahariar/material-bibata-cursor/releases/download/v1.6.0/bibata-material-dark-v1.6.0.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://github.com/SakibShahariar/material-bibata-cursor/releases/download/v1.5.0/bibata-material-dark-v1.5.0.tar.gz"
+        "url": "https://github.com/SakibShahariar/material-bibata-cursor/releases/download/v1.6.0/bibata-material-dark-v1.6.0.tar.gz"
       }
     },
     "material-bibata-cursor-Light": {
       "flake": false,
       "locked": {
-        "lastModified": 1790087891,
-        "narHash": "sha256-eb9rBKE4lIqET4a7VgHxDqWHJy064+qdVVanaQAMTic=",
+        "lastModified": 1796615900,
+        "narHash": "sha256-gYTr2dJ7FU3bj9XdmEYPpaniXlOu1XNfGuSkVK1DuiQ=",
         "type": "tarball",
-        "url": "https://github.com/SakibShahariar/material-bibata-cursor/releases/download/v1.5.0/bibata-material-light-v1.5.0.tar.gz"
+        "url": "https://github.com/SakibShahariar/material-bibata-cursor/releases/download/v1.6.0/bibata-material-light-v1.6.0.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://github.com/SakibShahariar/material-bibata-cursor/releases/download/v1.5.0/bibata-material-light-v1.5.0.tar.gz"
+        "url": "https://github.com/SakibShahariar/material-bibata-cursor/releases/download/v1.6.0/bibata-material-light-v1.6.0.tar.gz"
       }
     },
     "mosaic-wm": {
@@ -788,11 +788,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1796487792,
-        "narHash": "sha256-Robn2ty9pdKplnmKrDJVfjEGNo+Q9UlsSkPCdze1sVQ=",
+        "lastModified": 1796574362,
+        "narHash": "sha256-UR2xYtXoTBRJfU8Pjw+8sGbhXx9Zx/dP/Bi65vPVNqE=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "9cc0d70d1e3a559038b8c98b769eb22c48a33780",
+        "rev": "5f0dc362920e37884a6667e354497a01f4e2bfeb",
         "type": "github"
       },
       "original": {
