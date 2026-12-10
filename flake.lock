@@ -168,11 +168,11 @@
         "serein": "serein"
       },
       "locked": {
-        "lastModified": 1796894121,
-        "narHash": "sha256-ImvvdtUxJktV60cxqAoet2INA7/mGvSWzF6/ItiXeHk=",
+        "lastModified": 1796902836,
+        "narHash": "sha256-nLQLlDxmapaz96uYYwZS42V1AsawtF0LvIt9NX3HfIQ=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "8b8777cb5504c0795f305ec482d778622f26ffa8",
+        "rev": "578135e6322993bc10d9e281bbcd55e5f5165090",
         "type": "github"
       },
       "original": {
