@@ -166,11 +166,11 @@
         "paperwm": "paperwm"
       },
       "locked": {
-        "lastModified": 1796832739,
-        "narHash": "sha256-EEyIHV7BZiLu13eXIMJ5kDZoK8+HZBqvcRZc2OkgzMk=",
+        "lastModified": 1796875261,
+        "narHash": "sha256-Kf5x0OxN3PUy1KmQQhw2sNnjKRjqMdnGf9KXpvdek2w=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "426debb20be7c29f3fa7c9b2a6c76cafabe27ea3",
+        "rev": "5b8c3ff090ea6d381977e9348a2ee6023214cb96",
         "type": "github"
       },
       "original": {
@@ -550,15 +550,24 @@
       }
     },
     "gotohp": {
-      "flake": false,
+      "inputs": {
+        "nixpkgs": [
+          "dryboil",
+          "nixpkgs"
+        ]
+      },
       "locked": {
-        "narHash": "sha256-3UzPl7ltossAEEzrXnNcQqPRWZIKPyz4TzpWkyXe4xg=",
-        "type": "file",
-        "url": "https://github.com/xob0t/gotohp/releases/latest/download/gotohp_amd64.deb"
+        "lastModified": 1796731846,
+        "narHash": "sha256-KZoS1m68P92ToTQx9H5kckwhBQaDjSbIekRARoAvFik=",
+        "owner": "xob0t",
+        "repo": "gotohp",
+        "rev": "1ca29b157a286f0910b05c5f41c93c156b3340f3",
+        "type": "github"
       },
       "original": {
-        "type": "file",
-        "url": "https://github.com/xob0t/gotohp/releases/latest/download/gotohp_amd64.deb"
+        "owner": "xob0t",
+        "repo": "gotohp",
+        "type": "github"
       }
     },
     "material-bibata-cursor-Dark": {
@@ -836,11 +845,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1796757986,
-        "narHash": "sha256-Cep/C8R1cd1slpJSBt5cnEj6FNY5okTtDSWLFY+lcWg=",
+        "lastModified": 1796853676,
+        "narHash": "sha256-XZlz2lOyOEzrKAJBIaqXi1mRyAmHWlaEp5m6eiR299s=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "1bd497079c815c351c68d9a9d1cd54866c5f863b",
+        "rev": "8a63cc175169a71f37a7e928f9412b05ce075bc5",
         "type": "github"
       },
       "original": {
