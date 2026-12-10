@@ -19,10 +19,7 @@
 		dryboil = {
 			type="github"; owner="drazape"; repo="nix-dryboil";
 			ref="nix-cache"; # latest build from alpha
-			inputs = {
-				nixpkgs.follows = "nixpkgs";
-				flake-parts.follows = "omniflake/flake-parts";
-			};
+			inputs.flake-parts.follows = "omniflake/flake-parts";
 		};
 	};
 
