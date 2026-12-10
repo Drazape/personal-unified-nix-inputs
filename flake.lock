@@ -169,10 +169,10 @@
       },
       "locked": {
         "lastModified": 1796894121,
-        "narHash": "sha256-ImvvdtUxJktV60cxqAoet2INA7/mGvSWzF6/ItiXeHk=",
+        "narHash": "sha256-nLQLlDxmapaz96uYYwZS42V1AsawtF0LvIt9NX3HfIQ=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "8b8777cb5504c0795f305ec482d778622f26ffa8",
+        "rev": "d6b3a3930e2fa7a43b46a21bb202dbd43ca68be2",
         "type": "github"
       },
       "original": {
