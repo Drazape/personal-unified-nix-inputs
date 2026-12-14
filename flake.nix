@@ -3,25 +3,31 @@
 
 	inputs = {
 		determinate = {url = "https://flakehub.com/f/DeterminateSystems/determinate/3";};
-		nixpkgs = { type="github"; owner="NixOS"; repo="nixpkgs"; ref="nixos-unstable"; };
+		nixpkgs.follows = "dryboil/nixpkgs";
 		omniflake = {
-			type="github"; owner="fzakaria"; repo="omniflake";
+			type = "github";
+			owner = "fzakaria";
+			repo = "omniflake";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
 		fish-awabbre = {
-			type="github"; owner="drazape"; repo="fish-awabbre";
-			ref="develop"; # dryBoil, whereas, follows the latest release
+			type = "github";
+			owner = "drazape";
+			repo = "fish-awabbre";
+			ref = "develop"; # dryBoil, whereas, follows the latest release
 			inputs = {
 				nixpkgs.follows = "nixpkgs";
 				flake-parts.follows = "omniflake/flake-parts";
 			};
 		};
 		dryboil = {
-			type="github"; owner="drazape"; repo="nix-dryboil";
-			ref="nix-cache"; # latest build from alpha
+			type = "github";
+			owner = "drazape";
+			repo = "nix-dryboil";
+			ref = "nix-cache"; # latest build from alpha
 			inputs.flake-parts.follows = "omniflake/flake-parts";
 		};
 	};
 
-	outputs = inputs@{...}: inputs;
+	outputs = inputs @ {...}: inputs;
 }
