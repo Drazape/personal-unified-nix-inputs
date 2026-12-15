@@ -871,11 +871,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1797200829,
-        "narHash": "sha256-/qMQg7e1lWk0ewuRmFQhC+eJKOr0iwKn81EV2JxiKXw=",
+        "lastModified": 1797302454,
+        "narHash": "sha256-cVItGqinitqChLywpggoK4T0PboqsV1D4AKo79m7L80=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "1266656cb555f2efc18eae7ef2eccffa04485c0d",
+        "rev": "9957625a20e5e54b56736a1e2f0eb293fb580e6c",
         "type": "github"
       },
       "original": {
