@@ -219,34 +219,6 @@
         "type": "github"
       }
     },
-    "fish-awabbre_2": {
-      "inputs": {
-        "fish-format": "fish-format_2",
-        "fish-helpText": "fish-helpText_2",
-        "flake-parts": [
-          "omniflake",
-          "flake-parts"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "treefmt-nix": "treefmt-nix_2"
-      },
-      "locked": {
-        "lastModified": 1797232246,
-        "narHash": "sha256-gtd/I4dka9h8Qi8M/vKiWD4+hKE6rTOxFRYZPgG4PBU=",
-        "owner": "drazape",
-        "repo": "fish-awabbre",
-        "rev": "5a1e6f64541a1abbb16d74f7721e502c672cf653",
-        "type": "github"
-      },
-      "original": {
-        "owner": "drazape",
-        "ref": "develop",
-        "repo": "fish-awabbre",
-        "type": "github"
-      }
-    },
     "fish-format": {
       "inputs": {
         "flake-parts": [
@@ -255,31 +227,6 @@
         ],
         "nixpkgs": [
           "dryboil",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795418672,
-        "narHash": "sha256-wojJbUp2gngMw621OZXIWttuKsklHLKLWj0bK9NPHOU=",
-        "owner": "Drazape",
-        "repo": "fish-format",
-        "rev": "7ba90af9a96936fedff0bffadbb98ca10b00d8e6",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Drazape",
-        "repo": "fish-format",
-        "type": "github"
-      }
-    },
-    "fish-format_2": {
-      "inputs": {
-        "flake-parts": [
-          "fish-awabbre",
-          "flake-parts"
-        ],
-        "nixpkgs": [
-          "fish-awabbre",
           "nixpkgs"
         ]
       },
@@ -321,31 +268,6 @@
         ],
         "nixpkgs": [
           "dryboil",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1794827315,
-        "narHash": "sha256-bQ/oZSdVXxzc5Y22m6CS5GZ4XMBQAJFKDiZRacmbSpQ=",
-        "owner": "Drazape",
-        "repo": "fish-helpText",
-        "rev": "1ba1150af3299f98b549f48df4ffcafe97cadb66",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Drazape",
-        "repo": "fish-helpText",
-        "type": "github"
-      }
-    },
-    "fish-helpText_2": {
-      "inputs": {
-        "flake-parts": [
-          "fish-awabbre",
-          "flake-parts"
-        ],
-        "nixpkgs": [
-          "fish-awabbre",
           "nixpkgs"
         ]
       },
@@ -912,7 +834,6 @@
       "inputs": {
         "determinate": "determinate",
         "dryboil": "dryboil",
-        "fish-awabbre": "fish-awabbre_2",
         "nixpkgs": [
           "dryboil",
           "nixpkgs"
@@ -994,27 +915,6 @@
       "inputs": {
         "nixpkgs": [
           "dryboil",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796678579,
-        "narHash": "sha256-2Q/NnIZQfZPvRPTXRUA0+3CCPJ8MvgqtYmSM3Q+wz0s=",
-        "owner": "numtide",
-        "repo": "treefmt-nix",
-        "rev": "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a",
-        "type": "github"
-      },
-      "original": {
-        "owner": "numtide",
-        "repo": "treefmt-nix",
-        "type": "github"
-      }
-    },
-    "treefmt-nix_2": {
-      "inputs": {
-        "nixpkgs": [
-          "fish-awabbre",
           "nixpkgs"
         ]
       },
