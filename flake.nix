@@ -2,7 +2,7 @@
 	description = "flake inputs for my NixOS system";
 
 	inputs = {
-		determinate = {url = "https://flakehub.com/f/DeterminateSystems/determinate/3";};
+		determinate.url = "https://flakehub.com/f/DeterminateSystems/determinate/3";
 		nixpkgs.follows = "dryboil/nixpkgs";
 		omniflake = {
 			type = "github";
