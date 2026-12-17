@@ -142,9 +142,8 @@
         "chromaleon": "chromaleon",
         "chromaleon-preload": "chromaleon-preload",
         "fish-awabbre": "fish-awabbre",
-        "fish-format": "fish-format",
+        "fish-decorate": "fish-decorate",
         "fish-hashmap": "fish-hashmap",
-        "fish-helpText": "fish-helpText",
         "fish-lock-buffer": "fish-lock-buffer",
         "fish-nixenv": "fish-nixenv",
         "flake-parts": [
@@ -168,11 +167,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797440580,
-        "narHash": "sha256-FIlweGffGpvfcY0CK6pHr2r8V7FmTGT9eev/OZJo3wo=",
+        "lastModified": 1797502934,
+        "narHash": "sha256-+XyMfo0k09vXOZZBAQjXOyZaQ4HFp7Pogwi/8ZidzkU=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "1788cf52ea3f22b625efc32544a86458e6bad4da",
+        "rev": "48b477cbaa6bdd571ff829d7f0596621e4d077d5",
         "type": "github"
       },
       "original": {
@@ -184,13 +183,9 @@
     },
     "fish-awabbre": {
       "inputs": {
-        "fish-format": [
+        "fish-decorate": [
           "dryboil",
-          "fish-format"
-        ],
-        "fish-helpText": [
-          "dryboil",
-          "fish-helpText"
+          "fish-decorate"
         ],
         "flake-parts": [
           "dryboil",
@@ -206,11 +201,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797341166,
-        "narHash": "sha256-/a4H9YlOT8L/FZkVlWI6+kHMaStNZb7/Zo8q5fs0LWU=",
+        "lastModified": 1797499826,
+        "narHash": "sha256-/QWNrJcYw6KsKAREdgrV0mJzaEDWtl6dUvHfteKRroc=",
         "owner": "Drazape",
         "repo": "fish-awabbre",
-        "rev": "d7f8b600af8b204f4715d4f78c055383a261a3d7",
+        "rev": "8770feb4df69a47a0825eed4ed2e3ff9ab0daa39",
         "type": "github"
       },
       "original": {
@@ -219,7 +214,7 @@
         "type": "github"
       }
     },
-    "fish-format": {
+    "fish-decorate": {
       "inputs": {
         "flake-parts": [
           "dryboil",
@@ -231,16 +226,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797341122,
-        "narHash": "sha256-0TvLjrBq61myRdslRapP/c/7oAJObeuhHuhjaR/UGkg=",
+        "lastModified": 1797500795,
+        "narHash": "sha256-NBoc5LA9LllhkM7RlMe70ilC9KtEGlKT3w3+yZHtl/A=",
         "owner": "Drazape",
-        "repo": "fish-format",
-        "rev": "562e6285922b3027ea345be65da979a9812960bd",
+        "repo": "fish-decorate",
+        "rev": "41b59b73865a9918ec754590efeffa0105e083dd",
         "type": "github"
       },
       "original": {
         "owner": "Drazape",
-        "repo": "fish-format",
+        "repo": "fish-decorate",
         "type": "github"
       }
     },
@@ -257,31 +252,6 @@
       "original": {
         "owner": "JoelTowell",
         "repo": "hashmap.fish",
-        "type": "github"
-      }
-    },
-    "fish-helpText": {
-      "inputs": {
-        "flake-parts": [
-          "dryboil",
-          "flake-parts"
-        ],
-        "nixpkgs": [
-          "dryboil",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797340874,
-        "narHash": "sha256-YMtDddDGPjX6QjC1tj70Oju2v1egwQo5OX4xYp2rIaQ=",
-        "owner": "Drazape",
-        "repo": "fish-helpText",
-        "rev": "106d769e147db1cdefee36f0fff6538e4c4913b0",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Drazape",
-        "repo": "fish-helpText",
         "type": "github"
       }
     },
@@ -587,11 +557,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797436955,
-        "narHash": "sha256-dhToirNw1q0gs9RIzdlB+qevyJrfJ4B8W4KL/VrXRSQ=",
+        "lastModified": 1797469466,
+        "narHash": "sha256-obfPbMfAiEPdM+1Wi8/TfyisdEGJJZ6ZoYT43FQTPwI=",
         "owner": "CoderDayton",
         "repo": "nightcap",
-        "rev": "04e6f6a1069c4017eb49040cbd244637a093b609",
+        "rev": "8dc3b29dc7abcb70769ef1f17b10963a9a0cb8d9",
         "type": "github"
       },
       "original": {
@@ -608,11 +578,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797436717,
-        "narHash": "sha256-MOR8zNozxQ+ZG5BNl5FBPr7rpNMJON0CM8ZJvaEa8xI=",
+        "lastModified": 1797469159,
+        "narHash": "sha256-ZCANgZ+0HKv/YF0TWFWbUZVP4/lHl0EestjhwyQ1fQI=",
         "owner": "CoderDayton",
         "repo": "nightcap-mac",
-        "rev": "de98a921612e9763a8492013f49b16c3029804e4",
+        "rev": "ea3b8d7cd5b21b279cd6b44b90031983bce71fb8",
         "type": "github"
       },
       "original": {
@@ -853,11 +823,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797439863,
-        "narHash": "sha256-hxmBqzVOcpHq52Wze5g//u8Z2AM5VnVHHBd8e3A3k5g=",
+        "lastModified": 1797492251,
+        "narHash": "sha256-v/gpL1i4uk5WgQQx7ZeTHCmvTGIdp81FKn1nM3K127U=",
         "owner": "ViceVerse-cz",
         "repo": "Serein",
-        "rev": "5dabd1136054cd10387423d7def5bee0318c77bd",
+        "rev": "ff8c84d4c145e4c1866a821ac48293ece466ef76",
         "type": "github"
       },
       "original": {
