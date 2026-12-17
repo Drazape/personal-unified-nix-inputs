@@ -163,15 +163,16 @@
         "nvidia-470xx": "nvidia-470xx",
         "nvidia-470xx-upstream-patches": "nvidia-470xx-upstream-patches",
         "paperwm": "paperwm",
+        "pullyard": "pullyard",
         "serein": "serein",
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797502934,
-        "narHash": "sha256-+XyMfo0k09vXOZZBAQjXOyZaQ4HFp7Pogwi/8ZidzkU=",
+        "lastModified": 1797516763,
+        "narHash": "sha256-IRhWb0++7uaweOEksQdjZnRzxDDq0nccBnC3CAb2Cis=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "48b477cbaa6bdd571ff829d7f0596621e4d077d5",
+        "rev": "1829bf2b38546e2e44996bb4b21e639808161c67",
         "type": "github"
       },
       "original": {
@@ -763,11 +764,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1797444393,
-        "narHash": "sha256-O3nBby9RIDql99gltf3S7qkRUxqOnMrEMHkZdrFsMBM=",
+        "lastModified": 1797516218,
+        "narHash": "sha256-9XwBCv5VzqrQh8dh+XIJOtoiEnCgIiZikG2rTNuB0gM=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "48a636494b90009b2a1f497cb9e26074d34aff05",
+        "rev": "6dc03ede2cb4cf140ab82ea93928c999517bc4b3",
         "type": "github"
       },
       "original": {
@@ -798,6 +799,19 @@
         "ref": "develop",
         "repo": "PaperWM",
         "type": "github"
+      }
+    },
+    "pullyard": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795174570,
+        "narHash": "sha256-cYh7gKOdyovR4qt0RFiVQIICLV46VNX9DC6vrclMMOs=",
+        "type": "tarball",
+        "url": "https://github.com/pullyard/pullyard/releases/latest/download/PullYard-linux-x86_64.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://github.com/pullyard/pullyard/releases/latest/download/PullYard-linux-x86_64.tar.gz"
       }
     },
     "root": {
