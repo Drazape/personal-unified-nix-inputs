@@ -163,16 +163,17 @@
         "nvidia-470xx": "nvidia-470xx",
         "nvidia-470xx-upstream-patches": "nvidia-470xx-upstream-patches",
         "paperwm": "paperwm",
+        "puffer-fish": "puffer-fish",
         "pullyard": "pullyard",
         "serein": "serein",
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797654204,
-        "narHash": "sha256-zwCD0DKwDztk9UeJVPhwnODtfWjB1tsz5PBtqfmhkuk=",
+        "lastModified": 1797674254,
+        "narHash": "sha256-1jBGrgqrlJAojHpn144Avv72cMTz7kVsIBj5lhWfc6o=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "77d8838a2e702313268e15cebd38c9e597333e8b",
+        "rev": "4d50b361259114b15ee10c6507546ba5b0237661",
         "type": "github"
       },
       "original": {
@@ -798,6 +799,22 @@
         "owner": "paperwm",
         "ref": "develop",
         "repo": "PaperWM",
+        "type": "github"
+      }
+    },
+    "puffer-fish": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1763062131,
+        "narHash": "sha256-Dhx5+XRxJvlhdnFyimNxFyFiASrGU4ZwyefsDwtKnSg=",
+        "owner": "nickeb96",
+        "repo": "puffer-fish",
+        "rev": "83174b07de60078be79985ef6123d903329622b8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nickeb96",
+        "repo": "puffer-fish",
         "type": "github"
       }
     },
