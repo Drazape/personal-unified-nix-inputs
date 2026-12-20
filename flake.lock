@@ -169,11 +169,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797674254,
-        "narHash": "sha256-1jBGrgqrlJAojHpn144Avv72cMTz7kVsIBj5lhWfc6o=",
+        "lastModified": 1797742802,
+        "narHash": "sha256-7FEbc6PZjYCUP6bDQnI+yV3DNJgYm6tsHNmxevnCVVc=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "4d50b361259114b15ee10c6507546ba5b0237661",
+        "rev": "d9c0bbb5f5bf6e854a95e0e440a9144dcf1a0097",
         "type": "github"
       },
       "original": {
@@ -294,11 +294,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797340907,
-        "narHash": "sha256-1LEcbfuw/HmyhAfhGaf0GaB5BpXF7WxN174XVuYNGps=",
+        "lastModified": 1797670673,
+        "narHash": "sha256-SsaT2FwjmHjoueyUWzlfl5Mff+CNQ5an16VYSQWQ8b4=",
         "owner": "Drazape",
         "repo": "fish-nixenv",
-        "rev": "4f8fbfa24cb22d3eefd7be6f111adbfcba22d385",
+        "rev": "0c4861ab2a443e6b2ea950a21b5a31f251d2a72a",
         "type": "github"
       },
       "original": {
@@ -559,11 +559,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797653749,
-        "narHash": "sha256-DX5+PZziZzaxrOP302nA4mtjkGQIeq6lDI7AViRN/0M=",
+        "lastModified": 1797675630,
+        "narHash": "sha256-PYfqnD9mkhaoH8c4iWgLxMfRZY0MTYwwISaYqZ52La8=",
         "owner": "CoderDayton",
         "repo": "nightcap",
-        "rev": "b2bd78f52034982ab7fb4f4d840d5305be890978",
+        "rev": "4185864208d7b91b196579e351ba0a90618566c6",
         "type": "github"
       },
       "original": {
@@ -580,11 +580,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797651666,
-        "narHash": "sha256-Pb48WcqPsP3FcG3b5u2pnWdR3vP8rF8sJSWd+DSA8aE=",
+        "lastModified": 1797720565,
+        "narHash": "sha256-NMpdymeIaqFS0aTnB94xNcNygosEiQDQzLaRN+z3Tck=",
         "owner": "CoderDayton",
         "repo": "nightcap-mac",
-        "rev": "1eb1edc5a4fa97e6687e8b488ab30b0526e364ab",
+        "rev": "58b77f513ad425b6ab686bf363297728b8a1eab1",
         "type": "github"
       },
       "original": {
@@ -765,11 +765,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1797601534,
-        "narHash": "sha256-sxT91Du8ThSJHzDcGdaBcHEdk7wCdnXvBevaRcFNHeg=",
+        "lastModified": 1797685278,
+        "narHash": "sha256-VIuIa1VQ+qEXWUFTJLGBG0GZeSAp+nr8YUruIa8hm1U=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "540a03bb39e56cc231ca7762d438cd31f9ac756d",
+        "rev": "be411284bba024876c2e31524d9d8b518a17bfb3",
         "type": "github"
       },
       "original": {
