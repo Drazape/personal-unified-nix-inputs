@@ -765,11 +765,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1797685278,
-        "narHash": "sha256-VIuIa1VQ+qEXWUFTJLGBG0GZeSAp+nr8YUruIa8hm1U=",
+        "lastModified": 1797772485,
+        "narHash": "sha256-OPlp/I19vxjslofEJlQXcaHAnanq/AgaEiGjDZws440=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "be411284bba024876c2e31524d9d8b518a17bfb3",
+        "rev": "88ab784488c4f6b9410850e2bcdc40968c5d4a84",
         "type": "github"
       },
       "original": {
