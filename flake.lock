@@ -169,11 +169,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797742802,
-        "narHash": "sha256-7FEbc6PZjYCUP6bDQnI+yV3DNJgYm6tsHNmxevnCVVc=",
+        "lastModified": 1797749052,
+        "narHash": "sha256-BXcpFHBCjEZONWObfaQqt+KfB1VIwaOPGH4cXi5+ZC4=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "d9c0bbb5f5bf6e854a95e0e440a9144dcf1a0097",
+        "rev": "928bdb3ece4599e084a40eff4d2804999171911c",
         "type": "github"
       },
       "original": {
@@ -203,11 +203,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797585070,
-        "narHash": "sha256-cu9AbOytKvYSUlQQ+Z95aR84BuVT7U/8+QFZOWT6jDU=",
+        "lastModified": 1797747393,
+        "narHash": "sha256-FvLd7pTNlfIyGrXDD0ZIPwoqgQld+Gg+H64SSfg/gmk=",
         "owner": "Drazape",
         "repo": "fish-awabbre",
-        "rev": "f26edc5b7c09f92081507f131fb35f8df39f1971",
+        "rev": "ab1b8df482db44b0af8c6ca7a82899d6fc569c93",
         "type": "github"
       },
       "original": {
