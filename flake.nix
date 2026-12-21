@@ -14,7 +14,7 @@
 			type = "github";
 			owner = "drazape";
 			repo = "nix-dryboil";
-			ref = "nix-cache"; # latest build from alpha
+			ref = "cache"; # latest build from alpha
 			inputs.flake-parts.follows = "omniflake/flake-parts";
 		};
 	};
