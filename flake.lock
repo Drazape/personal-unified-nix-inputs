@@ -178,7 +178,7 @@
       },
       "original": {
         "owner": "drazape",
-        "ref": "nix-cache",
+        "ref": "cache",
         "repo": "nix-dryboil",
         "type": "github"
       }
