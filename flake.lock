@@ -169,11 +169,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1798106125,
-        "narHash": "sha256-iFwxbt824xdmR+L2R5a+kT7yYxZ2hNQcQwRFPdyNuBk=",
+        "lastModified": 1798111003,
+        "narHash": "sha256-0Bs1FJQXC1Dowy2UP+cW1BJvrUbdwGSLTkEI1/SWsNQ=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "6c8aba5a483c9a1a048927b53fcb868a457a5cf2",
+        "rev": "7d902c8bc039ae7948fc48f23c71f8c65ffe4830",
         "type": "github"
       },
       "original": {
