@@ -169,11 +169,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1798178517,
-        "narHash": "sha256-8U5PQ8BUQY8IYJH+fk8uJl8Gz/JFe90L92gLhtmd+Lw=",
+        "lastModified": 1798193234,
+        "narHash": "sha256-WGSDDTITqe+ak+ndZjHrwb+NaZtRrY/6iGSJ6vd6+nc=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "15fc7b8f019b38d4dc3338b8258af947ee135798",
+        "rev": "bff75eef8b6b1132cf2c36ae1fb6f8f3efb92eff",
         "type": "github"
       },
       "original": {
@@ -203,11 +203,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798178119,
-        "narHash": "sha256-REJuf9g9Qpiz3Vft8prrFFoEFhbzrlT+EgP1eyRSGMc=",
+        "lastModified": 1798189835,
+        "narHash": "sha256-tQ+IZpuoMik56a9hEPg7IjrybdPCvk7SbnM03JGyWN0=",
         "owner": "Drazape",
         "repo": "fish-awabbre",
-        "rev": "cf90270be906d28b6e22a239406137f32c2c315a",
+        "rev": "3570745c822bd885b0b560356f7f1fec99b23714",
         "type": "github"
       },
       "original": {
@@ -854,11 +854,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798105574,
-        "narHash": "sha256-xJPkwVlpCYuNJa7DnOOoj0jSG8P8ce359wsStuyAnjs=",
+        "lastModified": 1798191045,
+        "narHash": "sha256-qKO436F0kS6ba2OYlF0xkiKJvpjqNCyn2JKIU8C7e3E=",
         "owner": "ViceVerse-cz",
         "repo": "Serein",
-        "rev": "cf390ce99a58b708709008cbfaae35b97836ee71",
+        "rev": "fb0da3365e2ed49d35eb7a346343bf17ebb44f1c",
         "type": "github"
       },
       "original": {
