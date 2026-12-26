@@ -170,11 +170,11 @@
         "zapfast": "zapfast"
       },
       "locked": {
-        "lastModified": 1798260307,
-        "narHash": "sha256-wYNEULLnC9VwK8Ya6M3oyIsijS79QLKg1zYcLFZm5g0=",
+        "lastModified": 1798278795,
+        "narHash": "sha256-ur7qwWHVDDymFRhtoM6BeMebfdvpVb0iWck+5vNj6oI=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "be6262009cc1ac8e4428f36b9c762a7929856b2a",
+        "rev": "edca2f469f78e515ee5bfd711377e945b386fb95",
         "type": "github"
       },
       "original": {
