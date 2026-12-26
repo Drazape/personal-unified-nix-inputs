@@ -166,14 +166,15 @@
         "puffer-fish": "puffer-fish",
         "pullyard": "pullyard",
         "serein": "serein",
-        "treefmt-nix": "treefmt-nix"
+        "treefmt-nix": "treefmt-nix",
+        "zapfast": "zapfast"
       },
       "locked": {
-        "lastModified": 1798214668,
-        "narHash": "sha256-ODpUodT0d75ed1xEPHo0OCXn4lA4YW77yfCBkMoH3v4=",
+        "lastModified": 1798260307,
+        "narHash": "sha256-wYNEULLnC9VwK8Ya6M3oyIsijS79QLKg1zYcLFZm5g0=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "492c3823887fd2d1bd9226673706e06cafe7c317",
+        "rev": "be6262009cc1ac8e4428f36b9c762a7929856b2a",
         "type": "github"
       },
       "original": {
@@ -842,6 +843,28 @@
         "omniflake": "omniflake"
       }
     },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "dryboil",
+          "zapfast",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797580610,
+        "narHash": "sha256-yTvztENzFoHl44aZNdsOdNxVQ5RQfOhcO7C7+hGAviA=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "7fa794cf6ea35b7d64455be9972fdd967d5748d5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
     "serein": {
       "inputs": {
         "flake-parts": [
@@ -930,6 +953,28 @@
       "original": {
         "owner": "numtide",
         "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "zapfast": {
+      "inputs": {
+        "nixpkgs": [
+          "dryboil",
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1798256226,
+        "narHash": "sha256-yE6O9K+zQlgBldGGzrvtWHUP5e2LqY7etd4+Tdnll4g=",
+        "owner": "crmne",
+        "repo": "zapfast",
+        "rev": "e271a83035cd4fee0409a91f5dc3dd080555a4e7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "crmne",
+        "repo": "zapfast",
         "type": "github"
       }
     }
