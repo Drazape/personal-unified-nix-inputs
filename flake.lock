@@ -170,11 +170,11 @@
         "zapfast": "zapfast"
       },
       "locked": {
-        "lastModified": 1798282483,
-        "narHash": "sha256-oKa6uMkN6Z8ZaFAUE4q9kwsefJyrJ2oxPh4Sy756ML4=",
+        "lastModified": 1798452589,
+        "narHash": "sha256-qaNwua/5i9iKk3imD4ZWgbXZvbsVr5tizzigwpIBkVs=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "88ed70a4c60906baa5cde10ca79371762a619e1d",
+        "rev": "58b42d55310e0d64b38adcfef5afc6696a2bfd18",
         "type": "github"
       },
       "original": {
@@ -204,11 +204,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798189835,
-        "narHash": "sha256-tQ+IZpuoMik56a9hEPg7IjrybdPCvk7SbnM03JGyWN0=",
+        "lastModified": 1798450096,
+        "narHash": "sha256-hx+Ku67UOe0OwyFceJN68gO+Bb7TpjD8iUliJd4SbCY=",
         "owner": "Drazape",
         "repo": "fish-awabbre",
-        "rev": "3570745c822bd885b0b560356f7f1fec99b23714",
+        "rev": "eb61f675622c469b6f9a734bdc3f55ec8558ab68",
         "type": "github"
       },
       "original": {
@@ -480,11 +480,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798201767,
-        "narHash": "sha256-h3ofaVNifYaDwbkPb2tocgJYKCLMACkI7qyjqoamPdY=",
+        "lastModified": 1798372800,
+        "narHash": "sha256-qEvgcYUUMq//2ybtGAcD1M5gej6lBBr6EaS9ErUfDsg=",
         "owner": "clementpoiret",
         "repo": "hylki-flake",
-        "rev": "e00d9a792dbb490f71e9066897a86132134bafef",
+        "rev": "22a3a7d6a43c4360d0182fd0fd46fac5fefe8afc",
         "type": "github"
       },
       "original": {
@@ -560,11 +560,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798209492,
-        "narHash": "sha256-qx3RbNnx3SKrlJPvXsV4HnlnVvO8sCioxwP2zicdZAc=",
+        "lastModified": 1798361260,
+        "narHash": "sha256-sIwc0G9Tpygm38aG+4oYp9Cyu8HwjNifcVHabJj5EXQ=",
         "owner": "CoderDayton",
         "repo": "nightcap",
-        "rev": "249d621ed6bdb4838be62a95d221027ed824ffed",
+        "rev": "86bd5c7b6de7436f9392a88ea4acc0cff1910894",
         "type": "github"
       },
       "original": {
@@ -581,11 +581,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798239057,
-        "narHash": "sha256-raFA8ZGfu0zvERw5anpLoIPaC4ovF0ISY51uisoEkLA=",
+        "lastModified": 1798450527,
+        "narHash": "sha256-m6yKZztMdTssi867S9wSHTFkT22WOROpdiXGf1+tr7o=",
         "owner": "CoderDayton",
         "repo": "nightcap-mac",
-        "rev": "e6519f7b8e1af2eb5d06396c4f9cd45a0a036130",
+        "rev": "145b7cfb0c108cb686a0136d94a5cc6b27a07049",
         "type": "github"
       },
       "original": {
@@ -709,11 +709,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1798133650,
-        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
+        "lastModified": 1798271609,
+        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+        "rev": "08188e72276848880a783b2a36619fe3766f3173",
         "type": "github"
       },
       "original": {
@@ -742,11 +742,11 @@
     "nvidia-470xx-upstream-patches": {
       "flake": false,
       "locked": {
-        "lastModified": 1796246246,
-        "narHash": "sha256-XycETZ1+y84lrTuhCCLtivCNZmBeSJ8aW9njQwDrZ/U=",
+        "lastModified": 1798410813,
+        "narHash": "sha256-tqVPv++XfuyBPhQJqtcu5xRgI3sQzjld5NeakUf0NFE=",
         "owner": "joanbm",
         "repo": "nvidia-470xx-linux-mainline",
-        "rev": "825e3cfdbf40e38effa2206d9e94c99b18e18866",
+        "rev": "1e6ebfae6b99665fda1fbc65edd84898bc9baae0",
         "type": "github"
       },
       "original": {
@@ -766,11 +766,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1798209309,
-        "narHash": "sha256-b5emKgw1hyeVvAZJ8VMdk9kfuAgBoFVBfCp0vFmJTds=",
+        "lastModified": 1798380695,
+        "narHash": "sha256-VQsmnMCTOqgW4dzCkZCBxaB1hj2yxs1Tbsym7871uAY=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "2a75ea2932d180a8dbb5f1c5448d692bcbbd3b79",
+        "rev": "36290741fa3e59abef116bc62c0d76dc0d90e464",
         "type": "github"
       },
       "original": {
@@ -877,11 +877,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798274822,
-        "narHash": "sha256-WZyj67qAaJF+l7mmeEv3fxMLT16vLiGs77CAah9Wpgs=",
+        "lastModified": 1798415841,
+        "narHash": "sha256-o3zx/HEtDQAAD89W8M2Ki9knu+u22yLWl69KpScng8E=",
         "owner": "ViceVerse-cz",
         "repo": "Serein",
-        "rev": "49d46e8b75dc1b8215475f0681282be6d93cd41a",
+        "rev": "7d68df288e7437f7f3bd3ff6c425a3bd039280aa",
         "type": "github"
       },
       "original": {
@@ -965,11 +965,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1798256226,
-        "narHash": "sha256-yE6O9K+zQlgBldGGzrvtWHUP5e2LqY7etd4+Tdnll4g=",
+        "lastModified": 1798404754,
+        "narHash": "sha256-oUB3L4yrrJ993sN0a3VMqZ0oYh3xzbSAb6cisDtLH00=",
         "owner": "crmne",
         "repo": "zapfast",
-        "rev": "e271a83035cd4fee0409a91f5dc3dd080555a4e7",
+        "rev": "94d469c3f3da4be03a355907e8b81f9a9ac0fc44",
         "type": "github"
       },
       "original": {
