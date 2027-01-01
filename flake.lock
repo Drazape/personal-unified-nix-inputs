@@ -150,6 +150,7 @@
           "omniflake",
           "flake-parts"
         ],
+        "gnome-bluetooth-battery-indicator": "gnome-bluetooth-battery-indicator",
         "gnome-improved-media-controls": "gnome-improved-media-controls",
         "gotohp": "gotohp",
         "hylki": "hylki",
@@ -170,11 +171,11 @@
         "zapfast": "zapfast"
       },
       "locked": {
-        "lastModified": 1798799842,
-        "narHash": "sha256-Tzbarwih6e3iRB68+0ITXpLfsv8eGbUY0IGsVWr5s58=",
+        "lastModified": 1798817988,
+        "narHash": "sha256-9RCrIK3WOMDOPXMRpINENdeWaCJ0i5h74YCQRrb9riA=",
         "owner": "drazape",
         "repo": "nix-dryboil",
-        "rev": "6963495bda3ee9d8ac1a26c8eb342c9d24ce117a",
+        "rev": "fda2e77deffcf953c6d19caf39a42be9dbde5a42",
         "type": "github"
       },
       "original": {
@@ -433,6 +434,22 @@
       "original": {
         "type": "tarball",
         "url": "https://flakehub.com/f/cachix/git-hooks.nix/0.1.941"
+      }
+    },
+    "gnome-bluetooth-battery-indicator": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791358889,
+        "narHash": "sha256-7nyIDHRP8bpd/RmLMn1Ge00uiHBOTZXxlje6GUEg3fo=",
+        "owner": "MichalW",
+        "repo": "gnome-bluetooth-battery-indicator",
+        "rev": "6a9cafc3208a5403397ec1ad02ac3739b9e24d49",
+        "type": "github"
+      },
+      "original": {
+        "owner": "MichalW",
+        "repo": "gnome-bluetooth-battery-indicator",
+        "type": "github"
       }
     },
     "gnome-improved-media-controls": {
@@ -766,11 +783,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1798730397,
-        "narHash": "sha256-Tbxg3oAGfU4q8BHmIDGljuDVgtufIakMvMbk5o5IHmA=",
+        "lastModified": 1798818086,
+        "narHash": "sha256-sk5VZQbZ7wjfhM1DcQVoWdJYXTkKGeLjZbV2NfdGFcc=",
         "owner": "fzakaria",
         "repo": "omniflake",
-        "rev": "e27541e84984d2c07f3e67b058400e37bd8e4379",
+        "rev": "0e2446dd08b12029f8a3485efc2eb104409bacfb",
         "type": "github"
       },
       "original": {
