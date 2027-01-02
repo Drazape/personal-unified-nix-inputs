@@ -17,6 +17,12 @@
 			ref = "cache"; # latest build from alpha
 			inputs.flake-parts.follows = "omniflake/flake-parts";
 		};
+		# until catched by omniflake
+		alt-for-ansi = {
+			type = "github";
+			owner = "Drazape";
+			repo = "Alt-for-ANSI";
+		};
 	};
 
 	outputs = inputs @ {...}: inputs;
